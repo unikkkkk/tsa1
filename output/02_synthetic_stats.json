@@ -1,0 +1,126 @@
+{
+  "normal_quadratic": {
+    "noise_law": "normal",
+    "trend": "quadratic",
+    "noise": {
+      "mean": {
+        "target": 0.0,
+        "estimate": -0.0512494,
+        "abs_error": 0.0512494,
+        "rel_error_pct": null
+      },
+      "var": {
+        "target": 25.0,
+        "estimate": 25.3153,
+        "abs_error": 0.315276,
+        "rel_error_pct": 1.261
+      },
+      "std": {
+        "target": 5.0,
+        "estimate": 5.03143,
+        "abs_error": 0.0314288,
+        "rel_error_pct": 0.629
+      }
+    },
+    "residuals": {
+      "mean": {
+        "target": 0.0,
+        "estimate": -5.84578e-14,
+        "abs_error": 5.84578e-14,
+        "rel_error_pct": null
+      },
+      "var": {
+        "target": 25.0,
+        "estimate": 25.3071,
+        "abs_error": 0.307106,
+        "rel_error_pct": 1.228
+      },
+      "std": {
+        "target": 5.0,
+        "estimate": 5.03062,
+        "abs_error": 0.0306169,
+        "rel_error_pct": 0.612
+      }
+    },
+    "trend_coeffs": {
+      "a0": {
+        "target": 10.0,
+        "estimate": 9.71939,
+        "abs_error": 0.280606,
+        "rel_error_pct": 2.806
+      },
+      "a1": {
+        "target": 0.0,
+        "estimate": 0.000125075,
+        "abs_error": 0.000125075,
+        "rel_error_pct": null
+      },
+      "a2": {
+        "target": 5e-07,
+        "estimate": 4.8812e-07,
+        "abs_error": 1.18804e-08,
+        "rel_error_pct": 2.376
+      }
+    },
+    "r2": 0.8977
+  },
+  "exponential_linear": {
+    "noise_law": "exponential",
+    "trend": "linear",
+    "noise": {
+      "mean": {
+        "target": 5.0,
+        "estimate": 5.0238,
+        "abs_error": 0.0237981,
+        "rel_error_pct": 0.476
+      },
+      "var": {
+        "target": 25.0,
+        "estimate": 25.3192,
+        "abs_error": 0.319182,
+        "rel_error_pct": 1.277
+      },
+      "std": {
+        "target": 5.0,
+        "estimate": 5.03182,
+        "abs_error": 0.031817,
+        "rel_error_pct": 0.636
+      }
+    },
+    "residuals": {
+      "mean": {
+        "target": 0.0,
+        "estimate": -1.68882e-14,
+        "abs_error": 1.68882e-14,
+        "rel_error_pct": null
+      },
+      "var": {
+        "target": 25.0,
+        "estimate": 25.3138,
+        "abs_error": 0.313824,
+        "rel_error_pct": 1.255
+      },
+      "std": {
+        "target": 5.0,
+        "estimate": 5.03128,
+        "abs_error": 0.0312846,
+        "rel_error_pct": 0.626
+      }
+    },
+    "trend_coeffs": {
+      "a0": {
+        "target": 15.0,
+        "estimate": 15.1506,
+        "abs_error": 0.150567,
+        "rel_error_pct": 1.004
+      },
+      "a1": {
+        "target": 0.002,
+        "estimate": 0.00197464,
+        "abs_error": 2.53564e-05,
+        "rel_error_pct": 1.268
+      }
+    },
+    "r2": 0.5621
+  }
+}
